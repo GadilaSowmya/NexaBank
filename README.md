@@ -78,4 +78,4 @@ HikariCP (Connection Pool)
 
 Maven
 
-© 2025 Rithikaa — Released under the MIT License; free to use, modify, and share without warranty.
+© 2025 GadilaSowmya — Released under the MIT License; free to use, modify, and share without warranty.
